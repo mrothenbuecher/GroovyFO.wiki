@@ -26,6 +26,13 @@ VARNAME := name of the variable
 
 ***
 ### .farbe / .colour
+
+COLOR := Color as String or java.awt.Color (Color.BLACK,Color.RED,...) if Color is null or empty color of the field/row will be reseted
+
+FIELD := name of the Field as String
+
+ROW := integer
+
 | language | syntax                                                                      | return value |
 | -------- | --------------------------------------------------------------------------- | ------------ |
 | FO       | ``````.farbe CMD`````` <br> ``````.colour CMD``````                         | |
@@ -33,6 +40,7 @@ VARNAME := name of the variable
 | GroovyFO | ``````farbe(CMD)`````` <br>``````color(CMD)``````<br>``````colour(CMD)``````| |
 
 Setting the Background color of a single field
+
 | language | syntax                                                                      | return value |
 | -------- | --------------------------------------------------------------------------- | ------------ |
 | FO       | ``````.farbe -HINTERGRUND COLOR FIELD`````` <br> ``````.colour -BACKGROUND COLOR FIELD``````                         | |
@@ -40,6 +48,7 @@ Setting the Background color of a single field
 | GroovyFO | ``````hfarbe(COLOR, FIELD)`````` <br>``````bcolor(COLOR, FIELD)``````<br>``````bcolour(COLOR, FIELD)``````| |
 
 Setting the Background color of a single field in a row
+
 | language | syntax                                                                      | return value |
 | -------- | --------------------------------------------------------------------------- | ------------ |
 | FO       | ``````.farbe -HINTERGRUND COLOR FIELD ROW`````` <br> ``````.colour -BACKGROUND COLOR FIELD ROW``````                         | |
@@ -47,6 +56,7 @@ Setting the Background color of a single field in a row
 | GroovyFO | ``````hfarbe(COLOR, FIELD, ROW)`````` <br>``````bcolor(COLOR, FIELD, ROW)``````<br>``````bcolour(COLOR, FIELD, ROW)``````| |
 
 Setting the background color of a row
+
 | language | syntax                                                                      | return value |
 | -------- | --------------------------------------------------------------------------- | ------------ |
 | FO       | ``````.farbe -HINTERGRUND COLOR ROW`````` <br> ``````.colour -BACKGROUND COLOR ROW``````                         | |
