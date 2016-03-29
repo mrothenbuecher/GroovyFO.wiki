@@ -1,4 +1,17 @@
+### .art / .type
+| language | syntax                                                             | return value |
+| -------- | ------------------------------------------------------------------ | ------------ |
+| FO       | ``````.art TYPE VARNAME`````` <br> ``````.type TYPE VARNAME``````  | |
+| JFOP     | ``````EKS.art(TYPE+" "+"VARNAME");``````                           | |
+| GroovyFO | ``````art(TYPE, VARNAME)`````` <br>``````type(TYPE, VARNAME)`````` | String "U\|"+'VARNAME' |
 
+| language | syntax                                                             | return value |
+| -------- | ------------------------------------------------------------------ | ------------ |
+| FO       | ``````.art TYPE VARNAME VARNAME1 VARNAME2 ...`````` <br> ``````.type TYPE VARNAME VARNAME1 VARNAME2 ...``````  | |
+| JFOP     | ``````EKS.art(TYPE+" "+"VARNAME VARNAME1 VARNAME2 ...");``````                           | |
+| GroovyFO | ``````art(TYPE, VARNAME, VARNAME1, VARNAME2, ...)`````` <br>``````type(TYPE, VARNAME, VARNAME1, VARNAME2, ...)`````` | String[] {"U\|"+'VARNAME', "U\|"+'VARNAME1', ...} |
+
+***
 ### .dazu / .add
 | language | syntax                                          | return value |
 | -------- | ----------------------------------------------- | ------------ |
