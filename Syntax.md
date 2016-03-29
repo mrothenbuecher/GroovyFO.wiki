@@ -39,7 +39,7 @@ ROW := integer
 | JFOP     | ``````EKS.farbe(CMD);``````                                                 | |
 | GroovyFO | ``````farbe(CMD)`````` <br>``````color(CMD)``````<br>``````colour(CMD)``````| |
 
-Setting the Background color of a single field
+Setting the background color of a single field
 
 | language | syntax                                                                      | return value |
 | -------- | --------------------------------------------------------------------------- | ------------ |
@@ -47,7 +47,7 @@ Setting the Background color of a single field
 | JFOP     | ``````EKS.farbe("-HINTERGRUND "+COLOR+" "+FIELD);``````                                                 | |
 | GroovyFO | ``````hfarbe(COLOR, FIELD)`````` <br>``````bcolor(COLOR, FIELD)``````<br>``````bcolour(COLOR, FIELD)``````| |
 
-Setting the Background color of a single field in a row
+Setting the background color of a single field in a row
 
 | language | syntax                                                                      | return value |
 | -------- | --------------------------------------------------------------------------- | ------------ |
@@ -62,6 +62,30 @@ Setting the background color of a row
 | FO       | ``````.farbe -HINTERGRUND COLOR ROW`````` <br> ``````.colour -BACKGROUND COLOR ROW``````                         | |
 | JFOP     | ``````EKS.farbe("-HINTERGRUND "+COLOR+" "+ROW);``````                                                 | |
 | GroovyFO | ``````hfarbe(COLOR, ROW)`````` <br>``````bcolor(COLOR, ROW)``````<br>``````bcolour(COLOR, ROW)``````| |
+
+Setting the foreground color of a single field
+
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe -VORDERGRUND COLOR FIELD`````` <br> ``````.colour -FOREGROUND COLOR FIELD``````                         | |
+| JFOP     | ``````EKS.farbe("-VORDERGRUND"+COLOR+" "+FIELD);``````                                                 | |
+| GroovyFO | ``````vfarbe(COLOR, FIELD)`````` <br>``````fcolor(COLOR, FIELD)``````<br>``````fcolour(COLOR, FIELD)``````| |
+
+Setting the foreground color of a single field in a row
+
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe -VORDERGRUND COLOR FIELD ROW`````` <br> ``````.colour -FOREGROUND COLOR FIELD ROW``````                         | |
+| JFOP     | ``````EKS.farbe("-VORDERGRUND "+COLOR+" "+FIELD+" "+ROW);``````                                                 | |
+| GroovyFO | ``````vfarbe(COLOR, FIELD, ROW)`````` <br>``````fcolor(COLOR, FIELD, ROW)``````<br>``````fcolour(COLOR, FIELD, ROW)``````| |
+
+Setting the foreground color of a row
+
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe -VORDERGRUND COLOR ROW`````` <br> ``````.colour -FORGROUND COLOR ROW``````                         | |
+| JFOP     | ``````EKS.farbe("-VORDERGRUND "+COLOR+" "+ROW);``````                                                 | |
+| GroovyFO | ``````vfarbe(COLOR, ROW)`````` <br>``````fcolor(COLOR, ROW)``````<br>``````fcolour(COLOR, ROW)``````| |
 
 ***
 ### .mache / .make
