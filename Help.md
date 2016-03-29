@@ -1,4 +1,9 @@
 ### .art / .type
+
+TYPE := GD TEXT R7.2 PS2:1.5 ...
+
+VARNAME := name of the variable
+
 | language | syntax                                                             | return value |
 | -------- | ------------------------------------------------------------------ | ------------ |
 | FO       | ``````.art TYPE VARNAME`````` <br> ``````.type TYPE VARNAME``````  | |
@@ -18,6 +23,35 @@
 | FO       | ``````.dazu CMD`````` <br> ``````.add CMD`````` | |
 | JFOP     | ``````EKS.dazu(CMD);``````                      | |
 | GroovyFO | ``````dazu(CMD)`````` <br>``````add(CMD)``````  | |
+
+***
+### .farbe / .colour
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe CMD`````` <br> ``````.colour CMD``````                         | |
+| JFOP     | ``````EKS.farbe(CMD);``````                                                 | |
+| GroovyFO | ``````farbe(CMD)`````` <br>``````color(CMD)``````<br>``````colour(CMD)``````| |
+
+Setting the Background color of a single field
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe -HINTERGRUND COLOR FIELD`````` <br> ``````.colour -BACKGROUND COLOR FIELD``````                         | |
+| JFOP     | ``````EKS.farbe("-HINTERGRUND "+COLOR+" "+FIELD);``````                                                 | |
+| GroovyFO | ``````hfarbe(COLOR, FIELD)`````` <br>``````bcolor(COLOR, FIELD)``````<br>``````bcolour(COLOR, FIELD)``````| |
+
+Setting the Background color of a single field in a row
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe -HINTERGRUND COLOR FIELD ROW`````` <br> ``````.colour -BACKGROUND COLOR FIELD ROW``````                         | |
+| JFOP     | ``````EKS.farbe("-HINTERGRUND "+COLOR+" "+FIELD+" "+ROW);``````                                                 | |
+| GroovyFO | ``````hfarbe(COLOR, FIELD, ROW)`````` <br>``````bcolor(COLOR, FIELD, ROW)``````<br>``````bcolour(COLOR, FIELD, ROW)``````| |
+
+Setting the background color of a row
+| language | syntax                                                                      | return value |
+| -------- | --------------------------------------------------------------------------- | ------------ |
+| FO       | ``````.farbe -HINTERGRUND COLOR ROW`````` <br> ``````.colour -BACKGROUND COLOR ROW``````                         | |
+| JFOP     | ``````EKS.farbe("-HINTERGRUND "+COLOR+" "+ROW);``````                                                 | |
+| GroovyFO | ``````hfarbe(COLOR, ROW)`````` <br>``````bcolor(COLOR, ROW)``````<br>``````bcolour(COLOR, ROW)``````| |
 
 ***
 ### .mache / .make
