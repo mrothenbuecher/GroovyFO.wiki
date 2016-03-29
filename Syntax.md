@@ -88,6 +88,46 @@ Setting the foreground color of a row
 | GroovyFO | ``````vfarbe(COLOR, ROW)`````` <br>``````fcolor(COLOR, ROW)``````<br>``````fcolour(COLOR, ROW)``````| |
 
 ***
+
+### .eingabe / .input
+***
+
+### .formel / .formula
+
+VAR:= variable with buffer letter (e.g. M|artex) as String
+
+VALUE := the value which should be assigned to the variable
+
+This method only assigns the value to the variable
+
+| language | syntax                                                                  | return value |
+| -------- | ----------------------------------------------------------------------- | ------------ |
+| FO       | ``````.formel VAR = "VALUE"`````` <br> ``````.formula VAR = "VALUE"``````   | |
+| JFOP     | ``````EKS.formel(VAR + "= \"" + VALUE+"\"");``````                              | |
+| GroovyFO | ``````fo(VAR , VALUE)``````                                             | the value which has been assigned|
+
+With this method you can compute within abas
+
+| language | syntax                                                                  | return value |
+| -------- | ----------------------------------------------------------------------- | ------------ |
+| FO       | ``````.formel VAR = VALUE`````` <br> ``````.formula VAR = VALUE``````   | |
+| JFOP     | ``````EKS.formel(VAR + "=" + VALUE);``````                              | |
+| GroovyFO | ``````formel(VAR , VALUE)`````` <br>     ``````formula(VAR , VALUE)``````| the value which has been assigned|
+
+***
+
+### .hinweis / .note
+***
+
+### .hole/ .select
+***
+
+### .kommando / .commando
+***
+
+### .lade / .load
+***
+
 ### .mache / .make
 | language | syntax                                                                  | return value |
 | -------- | ----------------------------------------------------------------------- | ------------ |
@@ -113,4 +153,10 @@ Setting the foreground color of a row
 | JFOP     | ``````EKS.mache("maske zeile -O");``````                                | |
 | GroovyFO | ``````entfZeile()`````` <br>``````removeRow()``````                     | |
 
+***
+
+### .menue
+***
+
+### .print / .println
 ***
