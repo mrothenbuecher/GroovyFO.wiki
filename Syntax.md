@@ -90,6 +90,11 @@ Setting the foreground color of a row
 ***
 
 ### .eingabe / .input
+| language | syntax                                                             | return value |
+| -------- | ------------------------------------------------------------------ | ------------ |
+| FO       | ``````.eingabe FONAME`````` <br> ``````.input FONAME``````  | |
+| JFOP     | ``````EKS.eingabe(FONAME);``````                           | |
+| GroovyFO | ``````ein(FONAME)`````` <br>``````eingabe(FONAME)`````` <br>``````in(FONAME)``````<br>``````input(FONAME)`````` | |
 ***
 
 ### .formel / .formula
