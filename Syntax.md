@@ -1,3 +1,9 @@
+### .absatz / .para
+***
+
+### .aktion / .action
+***
+
 ### .art / .type
 
 TYPE := GD TEXT R7.2 PS2:1.5 ...
@@ -25,6 +31,48 @@ VARNAME := name of the variable
 | GroovyFO | ``````dazu(CMD)`````` <br>``````add(CMD)``````  | |
 
 ***
+
+### .atext
+***
+
+### .ausgabe / .output
+***
+
+### .belegen / .occupy
+***
+
+### .blocksatz / .justified
+***
+
+### .blocksatz / .justified
+***
+
+### .box
+***
+
+### .bringe/ .rewrite
+***
+
+### .browser
+***
+
+### .datei / .file
+***
+
+### .drucke/ .print
+***
+
+### .editiere/ .edit
+***
+
+### .eingabe / .input
+| language | syntax                                                             | return value |
+| -------- | ------------------------------------------------------------------ | ------------ |
+| FO       | ``````.eingabe FONAME`````` <br> ``````.input FONAME``````  | |
+| JFOP     | ``````EKS.eingabe(FONAME);``````                           | |
+| GroovyFO | ``````ein(FONAME)`````` <br>``````eingabe(FONAME)`````` <br>``````in(FONAME)``````<br>``````input(FONAME)`````` | |
+***
+
 ### .farbe / .colour
 
 COLOR := Color as String or java.awt.Color (Color.BLACK,Color.RED,...) if Color is null or empty color of the field/row will be reseted
@@ -89,12 +137,13 @@ Setting the foreground color of a row
 
 ***
 
-### .eingabe / .input
-| language | syntax                                                             | return value |
-| -------- | ------------------------------------------------------------------ | ------------ |
-| FO       | ``````.eingabe FONAME`````` <br> ``````.input FONAME``````  | |
-| JFOP     | ``````EKS.eingabe(FONAME);``````                           | |
-| GroovyFO | ``````ein(FONAME)`````` <br>``````eingabe(FONAME)`````` <br>``````in(FONAME)``````<br>``````input(FONAME)`````` | |
+### .fehler / .error
+***
+
+### .fenster / .window
+***
+
+### .flattersatz / .unjustified
 ***
 
 ### .formel / .formula
@@ -121,6 +170,12 @@ With this method you can compute within abas
 
 ***
 
+### .gedruckt/ .printed
+***
+
+### .hilfe / .help
+***
+
 ### .hinweis / .note
 ***
 
@@ -130,7 +185,19 @@ With this method you can compute within abas
 ### .kommando / .commando
 ***
 
+### .kopieren / .copy
+***
+
 ### .lade / .load
+***
+
+### .laenge / .length
+***
+
+### .lesen / .read
+***
+
+### .links / .left
 ***
 
 ### .mache / .make
@@ -163,5 +230,47 @@ With this method you can compute within abas
 ### .menue
 ***
 
-### .print / .println
+### .merke / .reserve
+***
+
+### .oben / .up
+***
+
+### .println
+***
+
+### .rechts / .right
+***
+
+### .schutz / .protection
+***
+
+### .seite / .page
+***
+
+### .setze / .set
+***
+
+### .sortiere / .sort
+***
+
+### .tabellensatz / .tablerecord
+***
+
+### .trenner / .seperator
+***
+
+### .uebersetzen / .translate
+***
+
+### .unten / .down
+***
+
+### .zeige / .view
+***
+
+### .zeile / .line
+***
+
+### .zuweisen / .assign
 ***
