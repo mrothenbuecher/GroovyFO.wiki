@@ -2,9 +2,10 @@
 
 | action | abas                                                       | groovyFo                                                    |
 | ------ | ---------------------------------------------------------- | ----------------------------------------------------------- |
-|  read  | `'M|foo'`                                                  | `println m.foo` or <br> `println m("foo")`                  |
-|  write | `.fo 'M|foo' = "hello world" `                             | `m.foo = "hello world"` or <br> `fo("M|foo", "hello world")`|
-| write<br> with interpretation  | `.fo 'M|foo' = "hello world "+'evtvar' ` | `m.foo = "hello world "+g.evtvar` or <br> `formula("M|foo", "\"hello world\"+'evtvar'")`|
+|  read  | `'M|foo'`                                                  | `m.foo`                  |
+|  write | `.fo 'M|foo' = "hello world" `                             | `m.foo = 'hello world'` or <br> `fo('M|foo', 'hello world')`|
+| write<br> with interpretation  | `.fo 'M|foo' = "hello world "+'evtvar' ` |  `formula('M|foo', \"hello world"+'evtvar'\)`|
+| get Result <br> as Java datatyp  |  |  `/* will return the Result computed by abas as Integer*/` <br>`def xi = expr(\ 1+1 \) `|
 
 **Note** 
 
