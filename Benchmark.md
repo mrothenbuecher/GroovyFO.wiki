@@ -1,5 +1,3 @@
-# Ergebnisse
-
 ## Beschreibung
 Eine Schleife bei der bis 10.000 gezählt und der Zähler einer anderen Variablen zugewiesen wird.
 
