@@ -1,4 +1,4 @@
-# Ergebnisse für Version 0.2-alpha
+# Ergebnisse
 
 ## Beschreibung
 Eine Schleife bei der bis 10.000 gezählt und der Zähler einer anderen Variablen zugewiesen wird.
@@ -55,6 +55,8 @@ Testcode FO.
 ```
 
 ## Ergebnis
+
+### version 0.2-alpha
 | Herkunft | durchschnittliche Dauer(ms) |
 | -------- | --------------------------- |
 | GroovyFO nur Groovy | 0,2|
