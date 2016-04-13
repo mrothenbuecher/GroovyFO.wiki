@@ -1,9 +1,21 @@
 ### .absatz / .para
 
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.absatz CMD` <br> `.para CMD` | |
+| JFOP     | `EKS.absatz(CMD);`             | |
+| GroovyFO | `absatz(CMD)` <br>`para(CMD)`  | |
 
 ***
 
 ### .aktion / .action
+
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.aktion CMD` <br> `.action CMD` | |
+| JFOP     | `EKS.aktion(CMD);`               | |
+| GroovyFO | `aktion(CMD)` <br>`action(CMD)`  | |
+
 ***
 
 ### .art / .type
@@ -25,16 +37,12 @@ VARNAME := name of the variable
 | GroovyFO | ``````art(TYPE, VARNAME, VARNAME1, VARNAME2, ...)`````` <br>``````type(TYPE, VARNAME, VARNAME1, VARNAME2, ...)`````` | String[] {"U\|"+'VARNAME', "U\|"+'VARNAME1', ...} |
 
 ***
-### .dazu / .add
+### .atext
 | language | syntax                                          | return value |
 | -------- | ----------------------------------------------- | ------------ |
-| FO       | ``````.dazu CMD`````` <br> ``````.add CMD`````` | |
-| JFOP     | ``````EKS.dazu(CMD);``````                      | |
-| GroovyFO | ``````dazu(CMD)`````` <br>``````add(CMD)``````  | |
-
-***
-
-### .atext
+| FO       | `.atext CMD` | |
+| JFOP     | `FO.atext(CMD);`               | |
+| GroovyFO | `atext(CMD)`  | |
 ***
 
 ### .ausgabe / .output
@@ -59,6 +67,15 @@ VARNAME := name of the variable
 ***
 
 ### .datei / .file
+***
+
+### .dazu / .add
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | ``````.dazu CMD`````` <br> ``````.add CMD`````` | |
+| JFOP     | ``````EKS.dazu(CMD);``````                      | |
+| GroovyFO | ``````dazu(CMD)`````` <br>``````add(CMD)``````  | |
+
 ***
 
 ### .drucke/ .print
