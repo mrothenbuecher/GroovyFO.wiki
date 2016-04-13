@@ -59,7 +59,7 @@ Testcode FO.
 | GroovyFO groovy | 0,2|
 | abas FO             | 577,3|
 
-### version 0.2-alpha
+### version 0.2-alpha (server: java 1.6.0_45)
 | Herkunft | durchschnittliche Dauer(ms) |
 | -------- | --------------------------- |
 | GroovyFO FO1        | 1461,1|
