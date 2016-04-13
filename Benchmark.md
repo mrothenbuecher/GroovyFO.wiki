@@ -54,11 +54,14 @@ Testcode FO.
 
 ## Ergebnis
 
+| Herkunft | durchschnittliche Dauer(ms) |
+| -------- | --------------------------- |
+| GroovyFO groovy | 0,2|
+| abas FO             | 577,3|
+
 ### version 0.2-alpha
 | Herkunft | durchschnittliche Dauer(ms) |
 | -------- | --------------------------- |
-| GroovyFO nur Groovy | 0,2|
 | GroovyFO FO1        | 1461,1|
 | GroovyFO FO2        | 6774,4|
 | GroovyFO FO         | 8248,9|
-| abas FO             | 577,3|
