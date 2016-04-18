@@ -113,9 +113,19 @@ VARNAME := name of the variable
 ***
 
 ### .drucke/ .print
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.drucke CMD` <br> `.print CMD` | |
+| JFOP     | `EKS.drucke(CMD);`                      | |
+| GroovyFO | `drucke(CMD)` <br>`print(CMD)`  | |
 ***
 
 ### .editiere/ .edit
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.editiere CMD` <br> `.edit CMD` | |
+| JFOP     | `EKS.editiere(CMD);`                      | |
+| GroovyFO | `editiere(CMD)` <br>`edit(CMD)`  | |
 ***
 
 ### .eingabe / .input
