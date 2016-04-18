@@ -46,21 +46,43 @@ VARNAME := name of the variable
 ***
 
 ### .ausgabe / .output
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.ausgabe CMD` <br> `.output CMD` | |
+| JFOP     | `EKS.ausgabe(CMD);`             | |
+| GroovyFO | `ausgabe(CMD)` <br>`output(CMD)`  | |
 ***
 
 ### .belegen / .occupy
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.belegen CMD` <br> `.occupy CMD` | |
+| JFOP     | `EKS.belegen(CMD);`             | |
+| GroovyFO | `belegen(CMD)` <br>`occupy(CMD)`  | |
 ***
 
 ### .blocksatz / .justified
-***
-
-### .blocksatz / .justified
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.blocksatz` <br> `.justified` | |
+| JFOP     | `FO.blocksatz("");`             | |
+| GroovyFO | `blocksatz()` <br>`justified()`  | |
 ***
 
 ### .box
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.box CMD`| |
+| JFOP     | `FO.box(CMD); <br> FO.box(title, text[]);`     | |
+| GroovyFO | `box(CMD)` <br>`box(title, text[])`  | |
 ***
 
 ### .bringe/ .rewrite
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.bringe CMD` <br> `.rewrite CMD` | |
+| JFOP     | `FO.bringe(CMD);` <br> `FO.bringe("");`      | |
+| GroovyFO | `bringe(CMD)` <br> `rewrite(CMD)` <br>`bringe()` <br>`rewrite()`  | |
 ***
 
 ### .browser
