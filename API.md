@@ -86,9 +86,21 @@ VARNAME := name of the variable
 ***
 
 ### .browser
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.browser CMD`| |
+| JFOP     | `EKS.browser(CMD);`             | |
+| GroovyFO | `browser(CMD)`| |
+
 ***
 
 ### .datei / .file
+| language | syntax                                          | return value |
+| -------- | ----------------------------------------------- | ------------ |
+| FO       | `.datei CMD` <br> `.file CMD` | |
+| JFOP     | `EKS.datei(CMD);`             | |
+| GroovyFO | `datei(CMD)` <br>`file(CMD)`  | |
+
 ***
 
 ### .dazu / .add
