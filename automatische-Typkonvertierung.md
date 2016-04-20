@@ -45,3 +45,7 @@ de.finetech.groovy.utils.datatypes.AbasDate
 | `.fo m|von = M|von +1 `                           | `m.von = m.von+1`<br>`m.von +=1`<br>`m.von++`|
 
 ### <a name="String"></a> String
+| abas Operation                              | GroovyFO Operation                                             |
+| --------------------------------------------| -------------------------------------------------------------- |
+| `.fo u|xtext = "Hello World"`               | `u.xtext = "Hello World"`<br>`u.xtext = 'Hello World'`         |
+| `.fo u|xtext = "Hello World "+'U|xi'`       | `u.xtext = "Hello World"+u.xi`<br>`u.xtext = 'Hello World'+u.xi`         |
