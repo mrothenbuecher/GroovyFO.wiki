@@ -37,11 +37,11 @@ de.finetech.groovy.utils.datatypes.AbasPointer
 ### <a name="AbasDate"></a> AbasDate
 de.finetech.groovy.utils.datatypes.AbasDate
 
-| abas Operation                                    | GroovyFO Operation                          |
-| ------------------------------------------------- | ------------------------------------------- |
-| `.fo u|xtext = M|von // 7`                        | `u.xtext = M.von % 7`                       |
-| `.fo u|xtext = M|von // 1`                        | `u.xtext = M.von % 1`                       |
-| `.fo m|von = "."`                                 | `m.von = "."`                               |
-| `.fo m|von = M|von +1 `                           | `m.von = m.von+1`<br>m.von +=1<br>m.von++`  |
+| abas Operation                                    | GroovyFO Operation                           |
+| ------------------------------------------------- | -------------------------------------------- |
+| `.fo u|xtext = M|von // 7`                        | `u.xtext = M.von % 7`                        |
+| `.fo u|xtext = M|von // 1`                        | `u.xtext = M.von % 1`                        |
+| `.fo m|von = "."`                                 | `m.von = "."`                                |
+| `.fo m|von = M|von +1 `                           | `m.von = m.von+1`<br>`m.von +=1`<br>`m.von++`|
 
 ### <a name="String"></a> String
