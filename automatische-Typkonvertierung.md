@@ -28,6 +28,7 @@ Grundlegend wird zwischen folgenden Datentypen unterschieden:
 
 ### <a name="AbasPointer"></a> AbasPointer
 de.finetech.groovy.utils.datatypes.AbasPointer
+
 | abas Operation                                    | GroovyFO Operation                          |
 | ------------------------------------------------- | ------------------------------------------- |
 | `.fo u|xid = 'm|vorgang^id'`                      | `u.xid = m.vorgang^"id"`                    |
@@ -35,6 +36,7 @@ de.finetech.groovy.utils.datatypes.AbasPointer
 
 ### <a name="AbasDate"></a> AbasDate
 de.finetech.groovy.utils.datatypes.AbasDate
+
 | abas Operation                                    | GroovyFO Operation                          |
 | ------------------------------------------------- | ------------------------------------------- |
 | `.fo u|xtext = M|von // 7`                        | `u.xtext = M.von % 7`                       |
