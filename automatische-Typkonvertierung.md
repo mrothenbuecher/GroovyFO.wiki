@@ -1,8 +1,8 @@
 Grundlegend wird zwischen folgenden Datentypen unterschieden:
 
-|Java Typ|abas Typ BezeichnunG\|
+|Java Typ|abas Typ Bezeichnung|
 | ------- | ------------------ |
-| [int](#int)     |(I[0-9]) <br>(IP.*) <br> (IN.*)<br>(K.*)|
+| [int](#int)     |(I[0-9]) <br>(IP.*) <br> (IN.*)<br>(K.*)<br>(AN.*)|
 | [double](#double)  |(R.*)<br>(M.*)|
 | [boolean](#boolean)|(B)<br>(BOOL)|
 | [AbasPointer](#AbasPointer) |(P.*)<br>(ID.*)<br>(VP.*)<br>(VID.*)<br>(C.*")|
