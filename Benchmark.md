@@ -49,7 +49,7 @@ Testcode FO.
 .fo xi = xj
 .fo xj = xj+1
 .weiter SCHLEIFE ? xi < 10000
-.weiter 
+.weiter
 ```
 
 ## Ergebnis
@@ -72,3 +72,10 @@ Testcode FO.
 | GroovyFO FO1        | 1463,0|
 | GroovyFO FO2        | 5850,5|
 | GroovyFO FO         | 7253,3|
+
+### version 0.5-alpha (server: java 1.6.0_45)
+| Herkunft | durchschnittliche Dauer(ms) |
+| -------- | --------------------------- |
+| GroovyFO FO1        | 1157,0|
+| GroovyFO FO2        | 4647,0|
+| GroovyFO FO         | 5997,0|
