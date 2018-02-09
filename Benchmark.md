@@ -79,3 +79,10 @@ Testcode FO.
 | GroovyFO FO1        | 1157,0|
 | GroovyFO FO2        | 4647,0|
 | GroovyFO FO         | 5997,0|
+
+### version 0.5.1-alpha (server: java 1.8.0_74)
+| Herkunft | durchschnittliche Dauer(ms) |
+| -------- | --------------------------- |
+| GroovyFO FO1        | 916,0|
+| GroovyFO FO2        | 3440.6|
+| GroovyFO FO         | 4408.6|
